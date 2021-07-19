@@ -1,4 +1,4 @@
-# DB2 Express Installation
+
 Environment: Ubuntu 18.04
 
 ## Download Db2 Express - C:
