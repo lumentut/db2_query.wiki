@@ -1,4 +1,3 @@
-# DB2 ODBC Connection
 
 ## Install **unixODBC**
 For connecting **Rails** application to the DB2 database, we need **unixODBC**, an open-source ODBC driver manager for UNIX.
