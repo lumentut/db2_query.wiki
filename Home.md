@@ -128,9 +128,10 @@ $ sudo -s
 $ which db2
 /home/joylove/sqllib/bin/db2
 ```
-2. Make sure the execution path is not listed in your **$PATH**
+2. Exit the root privilege and make sure the execution path is not listed in your **$PATH**
 ```bash
 # Example:
+$ exit
 $ echo $PATH
 /home/joylove/.rbenv/shims:/home/joylove/.rbenv/bin:/home/joylove/.nvm/versions/node/v12.22.1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
 ```
