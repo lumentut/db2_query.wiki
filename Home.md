@@ -153,6 +153,17 @@ db2 =>
 ```
 Note: The database creation will take a long time, so don't worry, it is not because there are errors.
 
+Then get the connection information:
+```bash
+$ db2 connect to LIBTEST
+
+   Database Connection Information
+
+ Database server        = DB2/LINUXX8664 11.5.5.0
+ SQL authorization ID   = JOYLOVE
+ Local database alias   = LIBTEST
+```
+
 
 
 
