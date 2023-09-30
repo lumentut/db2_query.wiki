@@ -101,13 +101,16 @@ logout
 root@joylove:~# exit
 exit
 ```
-8. How to start database
+8. How to start/stop database
 ```bash
 $ sudo -i
 root@joylove:~# su - db2inst1
 db2inst1@joylove:~$ db2start
 09/30/2023 22:07:26     0   0   SQL1063N  DB2START processing was successful.
 SQL1063N  DB2START processing was successful.
+db2inst1@joylove:~$ db2stop
+09/30/2023 22:07:20     0   0   SQL1064N  DB2STOP processing was successful.
+SQL1064N  DB2STOP processing was successful.
 ```
 
 
