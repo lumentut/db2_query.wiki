@@ -101,7 +101,7 @@ logout
 root@joylove:~# exit
 exit
 ```
-8. How to start/stop database
+## How to start/stop database
 ```bash
 $ sudo -i
 root@joylove:~# su - db2inst1
